@@ -5,7 +5,10 @@ This command adds the `co-lang` library as a submodule to the folder where you a
 ```
 git submodule add https://gitlab.com/venuitisolutions/co-lang
 ```
-You can change the submodule directory by specifying the path to it at the end of the command (ex.: `git submodule add <MODULE_REPO> src/some-directory`).  
+You can change the submodule directory by specifying the path to it at the end of the command:
+```
+git submodule add <MODULE_REPO> src/some-directory
+```
 `.gitmodules` - this is a configuration file that stores the correspondence between the URL of the project and the local subdirectory to which you downloaded it.
 
 ### 💾 Clone a project containing submodules
